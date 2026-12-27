@@ -2,7 +2,7 @@
 
 # World ID Example - Mesha Airdrop
 
-This repository contains an example decentralized application (dapp) for [World ID](https://id.worlcoin.org). With Mesha Airdrop test airdropping an ERC-20 token validating a single person can only claim a token once.
+This repository contains an example decentralized application (dapp) for [World ID](https://id.worldcoin.org). With Mesha Airdrop test airdropping an ERC-20 token validating a single person can only claim a token once.
 
 > World ID is a mechanism to verify a single human has performed a specific action only once without exposing any personal information.
 
